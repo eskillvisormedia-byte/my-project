@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Swat Winter Escape · Explora.pk</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#0F2A3F;--ink2:#24425A;--muted:#5D7A90;--blue:#2F7FB8;--ice:#D9EAF6;--line:#CFE2F0;--bg:#F5F9FC;--card:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#cfd6de}
+body{font-family:"DM Sans",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:var(--bg);position:relative;overflow:hidden;page-break-after:always;padding:16mm 15mm 0}
+.page:last-child{page-break-after:auto}
+@media screen{body{display:flex;flex-direction:column;align-items:center;gap:10mm;padding:10mm 0}}
+.brand{font:700 20px "DM Sans";letter-spacing:-.01em;color:var(--ink)}
+.brand i{font-style:normal;color:var(--blue)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9mm}
+.pill{background:var(--ink);color:#fff;font:700 10.5px "DM Sans";letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:40px}
+.pill.light{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.eyebrow{font:700 11.5px "DM Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.display{font-family:"Big Shoulders Display";font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}
+.foot{position:absolute;left:15mm;right:15mm;bottom:8mm;display:flex;justify-content:space-between;font:500 9.5px "DM Sans";color:var(--muted);letter-spacing:.06em}
+.foot b{color:var(--ink)}
+.flakes{position:absolute;inset:0;pointer-events:none}
+.photo{border-radius:16px;overflow:hidden;background:var(--ice);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .cap{position:absolute;left:12px;bottom:12px;background:rgba(15,42,63,.78);color:#fff;font:700 10px "DM Sans";letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:20px}
+.card{background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:0 5px 16px rgba(15,42,63,.07)}
+.card .t{font:700 10.5px "DM Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.card p{font:400 13.5px/1.55 "DM Sans";color:var(--ink2)}
+ul.dots{list-style:none;display:flex;flex-direction:column;gap:6px}
+ul.dots li{display:flex;gap:9px;font:400 12.5px/1.45 "DM Sans";color:var(--ink2)}
+ul.dots li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:6px}
+ul.dots li b{color:var(--ink)}
+.note{font:italic 400 11px/1.45 "DM Sans";color:var(--muted)}
+
+/* cover */
+.cover{padding:0}
+.cover .hero{position:absolute;inset:0}
+.cover .hero img{width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(245,249,252,.96) 0%,rgba(245,249,252,.88) 30%,rgba(245,249,252,0) 52%,rgba(15,42,63,0) 70%,rgba(15,42,63,.75) 100%)}
+.cover .inner{position:absolute;inset:16mm 15mm}
+.cover h1{font-size:104px;color:var(--ink);margin:8px 0 14px}
+.cover .route{display:flex;gap:6px;flex-wrap:wrap}
+.cover .route span{background:rgba(255,255,255,.9);border:1.5px solid var(--line);border-radius:40px;padding:6px 12px;font:500 12px "DM Sans"}
+.cover .route span.arrow{background:none;border:none;padding:6px 0;color:var(--blue);font-weight:700}
+.cover .dates{font:800 30px "Big Shoulders Display";text-transform:uppercase;color:var(--blue);margin-top:12px;letter-spacing:.02em}
+.cover .pricebar{position:absolute;left:0;right:0;bottom:0;background:var(--ink);color:#fff;border-radius:20px;padding:16px 22px;display:flex;justify-content:space-between;align-items:center}
+.cover .pricebar small{font:500 10.5px "DM Sans";color:#A9CBE4;letter-spacing:.12em;text-transform:uppercase;display:block}
+.cover .pricebar b{font:900 40px "Big Shoulders Display";display:block;line-height:1}
+.cover .pricebar .r{text-align:right}
+.cover .badges{position:absolute;left:0;right:0;bottom:92px;display:flex;gap:8px}
+.cover .badges span{background:rgba(255,255,255,.92);color:var(--ink);font:700 11px "DM Sans";padding:7px 12px;border-radius:30px;letter-spacing:.02em}
+
+/* overview */
+.h2{font-size:56px;margin:6px 0 4mm}
+.lead{font:400 13.5px/1.55 "DM Sans";color:var(--ink2);max-width:150mm;margin-bottom:7mm}
+.days3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:7mm}
+.dayc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 16px rgba(15,42,63,.07)}
+.dayc .photo{border-radius:0;height:58mm}
+.dayc .b{padding:11px 13px 13px}
+.dayc .n{font:900 30px/1 "Big Shoulders Display";color:var(--blue)}
+.dayc .d{font:700 10px "DM Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:3px 0 4px}
+.dayc h3{font:800 19px/1.05 "Big Shoulders Display";text-transform:uppercase;margin-bottom:6px}
+.dayc p{font:400 12.5px/1.5 "DM Sans";color:var(--ink2)}
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 5px 16px rgba(15,42,63,.07)}
+.hl div{display:flex;gap:10px;align-items:flex-start;font:500 13.5px/1.4 "DM Sans";color:var(--ink)}
+.hl svg{flex:none;margin-top:1px}
+
+/* day pages */
+.dayhead{display:flex;align-items:flex-end;gap:16px;margin-bottom:5mm}
+.dayhead .num{font:900 104px/.78 "Big Shoulders Display";color:var(--blue)}
+.dayhead .meta{font:700 11px "DM Sans";letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.dayhead h2{font:800 38px/1 "Big Shoulders Display";text-transform:uppercase;margin-top:4px}
+.photos2{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;height:92mm;margin-bottom:6mm}
+.photos1{height:62mm;margin-bottom:5mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid2 .wide{grid-column:1/-1}
+.route-tl{position:relative;display:flex;flex-direction:column;gap:10px;padding-left:2px}
+.route-tl li{list-style:none;display:grid;grid-template-columns:20px 1fr;gap:8px;font:400 13.5px/1.5 "DM Sans";color:var(--ink2);position:relative}
+.route-tl li::before{content:"";width:11px;height:11px;border-radius:50%;border:2.5px solid var(--blue);background:#fff;margin-top:3px;z-index:1}
+.route-tl li:not(:last-child)::after{content:"";position:absolute;left:5.5px;top:16px;bottom:-9px;width:1.5px;background:var(--line)}
+.route-tl b{color:var(--ink)}
+.stay{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.stay .card{background:var(--ink);color:#fff}
+.stay .card .t{color:#A9CBE4}
+.stay .card p{color:#fff;font-weight:500}
+
+/* inclusions */
+.ie{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6mm}
+.ie .card h3{font:800 24px "Big Shoulders Display";text-transform:uppercase;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+ul.ticks,ul.cross{list-style:none;display:flex;flex-direction:column;gap:11px}
+ul.ticks li,ul.cross li{display:grid;grid-template-columns:20px 1fr;gap:8px;font:400 13.5px/1.5 "DM Sans";color:var(--ink2)}
+ul.ticks li::before{content:"✓";width:18px;height:18px;border-radius:50%;background:#E3F1E8;color:#2E8B57;font:700 11px/18px "DM Sans";text-align:center}
+ul.cross li::before{content:"✕";width:18px;height:18px;border-radius:50%;background:#FBE9E7;color:#C0442E;font:700 10px/18px "DM Sans";text-align:center}
+.pack{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pack .card{text-align:left}
+.pack svg{margin-bottom:6px}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:2mm 0 4mm}
+.price{border-radius:20px;padding:18px 20px;background:#fff;box-shadow:0 5px 16px rgba(15,42,63,.07);position:relative}
+.price.main{background:var(--ink);color:#fff}
+.price .lbl{font:700 10.5px "DM Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.price.main .lbl{color:#A9CBE4}
+.price .amt{font:900 50px/1 "Big Shoulders Display";margin:8px 0 2px}
+.price .per{font:500 12px "DM Sans";color:var(--muted)}
+.price.main .per{color:#CFE2F0}
+.price .tagx{position:absolute;top:16px;right:16px;font:700 9.5px "DM Sans";letter-spacing:.12em;text-transform:uppercase;background:var(--blue);color:#fff;padding:5px 9px;border-radius:20px}
+.kids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:5mm}
+.kids .card{text-align:center;padding:12px}
+.kids .k{font:900 26px "Big Shoulders Display";color:var(--blue)}
+.bank{background:#fff;border:2px dashed var(--blue);border-radius:20px;padding:18px 22px;margin-bottom:5mm}
+.bank .row{display:grid;grid-template-columns:42mm 1fr;padding:7px 0;border-bottom:1px solid var(--line);font:400 13px "DM Sans"}
+.bank .row:last-child{border:0}
+.bank .row span{color:var(--muted);font-weight:500}
+.bank .row b{font-weight:700;letter-spacing:.02em}
+.bank .acc{font:800 22px "Big Shoulders Display";letter-spacing:.06em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.steps .card .n{font:900 26px/1 "Big Shoulders Display";color:var(--blue);margin-bottom:4px}
+.cta{position:absolute;left:15mm;right:15mm;bottom:20mm;height:52mm;border-radius:20px;overflow:hidden}
+.cta img{width:100%;height:100%;object-fit:cover}
+.cta .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,42,63,.88) 0%,rgba(15,42,63,.55) 55%,rgba(15,42,63,.1) 100%);padding:18px 24px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.cta .ov .display{font-size:44px}
+.cta .ov p{font:500 13px "DM Sans";color:#D9EAF6;margin-top:6px;max-width:100mm}
+</style></head>
+<body>
+
+<!-- 1 COVER -->
+<section class="page cover">
+  <div class="hero"><img src="img/0.jpg" alt=""></div><div class="shade"></div>
+  <div class="inner">
+    <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill">Group Tour</div></div>
+    <div class="eyebrow">Group Winter Tour · 3 Days / 2 Nights</div>
+    <h1 class="display">Swat Winter<br>Escape</h1>
+    <div class="route"><span>Islamabad</span><span class="arrow">→</span><span>Malam Jabba</span><span class="arrow">→</span><span>Kalam</span><span class="arrow">→</span><span>Islamabad</span></div>
+    <div class="dates">24 – 26 December</div>
+    <div class="badges"><span>Coaster transport</span><span>Deluxe hotels</span><span>Prado jeep safari</span><span>Bonfire night</span></div>
+    <div class="pricebar"><div><small>Starting from</small><b>PKR 24,000</b></div><div class="r"><small>Per person · 4-person room sharing</small><small style="color:#fff;margin-top:4px">Book with 50% advance</small></div></div>
+  </div>
+</section>
+
+<!-- 2 OVERVIEW -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">Trip at a glance</div></div>
+  <div class="eyebrow">3 Days · 2 Nights · Islamabad se Islamabad</div>
+  <h2 class="display h2">Barf, pahar aur<br>yaadgaar safar</h2>
+  <p class="lead">Malam Jabba ki snowy slopes se Kalam ke pine forests aur Mahodand ki jheel tak. Coaster mein aaram se safar, deluxe hotel stay, Prado jeep safari aur bonfire wali raat. Sab kuch ek package mein.</p>
+  <div class="days3">
+    <div class="dayc"><div class="photo"><img src="img/1.jpg" alt=""></div><div class="b"><div class="n">01</div><div class="d">24 December</div><h3>Islamabad → Malam Jabba</h3><p>Motorway, Malakand Pass, Swat river view points, chairlift aur valley view.</p></div></div>
+    <div class="dayc"><div class="photo"><img src="img/3.jpg" alt=""></div><div class="b"><div class="n">02</div><div class="d">25 December</div><h3>Malam Jabba → Kalam</h3><p>Pine forest drive, Kalam bazaar, river photography aur bonfire jamming.</p></div></div>
+    <div class="dayc"><div class="photo"><img src="img/5.jpg" alt=""></div><div class="b"><div class="n">03</div><div class="d">26 December</div><h3>Kalam → Islamabad</h3><p>Prado jeep safari: Ushu Forest aur Mahodand Lake, phir wapsi.</p></div></div>
+  </div>
+  <div class="eyebrow" style="margin-bottom:10px">Trip highlights</div>
+  <div class="hl">
+    HIGHLIGHTS
+  </div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>Representative images · 02</span></div>
+</section>
+
+<!-- 3 DAY 1 -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">Itinerary</div></div>
+  <div class="dayhead"><div class="num">01</div><div><div class="meta">Day one · 24 December</div><h2>Islamabad → Malam Jabba</h2></div></div>
+  <div class="photos2"><div class="photo"><img src="img/1.jpg" alt=""><span class="cap">Malam Jabba</span></div><div class="photo"><img src="img/2.jpg" alt=""><span class="cap">Swat River</span></div></div>
+  <div class="grid2">
+    <div class="card wide"><div class="t">Subah · 6:30–7:00 AM · Route aur points</div>
+      <ul class="route-tl">
+        <li><span><b>Hard Rock Lodges, Islamabad</b> se pickup. Coaster mein departure.</span></li>
+        <li><span><b>M1 Motorway</b> se Swat ki taraf safar (lagbhag 2 ghante).</span></li>
+        <li><span><b>Chakdara / Malakand Pass:</b> Swat river ke view points, tea break.</span></li>
+        <li><span><b>Mingora:</b> Swat ka main city area, yahan se road pahadi hoti hai.</span></li>
+        <li><span><b>Madyan / Bahrain:</b> Swat river ke kinare chhota stop, photography.</span></li>
+        <li><span><b>Malam Jabba:</b> Check-in aur lunch.</span></li>
+      </ul></div>
+    <div class="card"><div class="t">Dopahar</div><p>Malam Jabba local tour, chairlift aur valley view.</p><p class="note" style="margin-top:4px">Chairlift ka winter operational status tour se pehle confirm kiya jayega.</p></div>
+    <div class="card"><div class="t">Shaam</div><p>Hotel rest, tea aur local market walk.</p></div>
+  </div>
+  <div class="stay"><div class="card"><div class="t">Night stay</div><p>Frontier Tower ya Corporate Lodges, Malam Jabba</p></div><div class="card"><div class="t">Meals</div><p>Dinner aur breakfast hotel mein</p></div></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>Representative images · 03</span></div>
+</section>
+
+<!-- 4 DAY 2 -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">Itinerary</div></div>
+  <div class="dayhead"><div class="num">02</div><div><div class="meta">Day two · 25 December</div><h2>Malam Jabba → Kalam</h2></div></div>
+  <div class="photos2"><div class="photo"><img src="img/3.jpg" alt=""><span class="cap">Kalam Valley</span></div><div class="photo"><img src="img/6.jpg" alt=""><span class="cap">Bonfire night</span></div></div>
+  <div class="grid2">
+    <div class="card wide"><div class="t">Subah · Breakfast ke baad · Points</div>
+      <ul class="route-tl">
+        <li><span><b>Skei Resort</b> visit (road aur weather allow kare to).</span></li>
+        <li><span><b>Waghera point</b> se guzar kar Kalam ki taraf.</span></li>
+        <li><span>Raaste mein <b>pine forest</b> aur <b>Swat river</b> ke view points.</span></li>
+        <li><span><b>Kalam:</b> Check-in aur lunch.</span></li>
+      </ul></div>
+    <div class="card"><div class="t">Dopahar</div><p>Kalam Bazaar walk, Kalam river ke kinare photography.</p></div>
+    <div class="card"><div class="t">Shaam</div><p>Bonfire aur jamming session. Garam chai, music aur barfili raat.</p></div>
+  </div>
+  <div class="stay"><div class="card"><div class="t">Night stay</div><p>Kabir's Hotel ya Florid Hotel, Kalam</p></div><div class="card"><div class="t">Meals</div><p>Dinner aur breakfast hotel mein</p></div></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>Representative images · 04</span></div>
+</section>
+
+<!-- 5 DAY 3 -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">Itinerary</div></div>
+  <div class="dayhead"><div class="num">03</div><div><div class="meta">Day three · 26 December</div><h2>Kalam Sightseeing → Islamabad</h2></div></div>
+  <div class="photos2"><div class="photo"><img src="img/5.jpg" alt=""><span class="cap">Mahodand Lake</span></div><div class="photo"><img src="img/4.jpg" alt=""><span class="cap">Ushu Forest · Prado safari</span></div></div>
+  <div class="grid2">
+    <div class="card wide"><div class="t">Subah · Prado jeeps mein transfer (1 jeep ≈ 6 log)</div>
+      <ul class="route-tl">
+        <li><span><b>Ushu Forest:</b> Deodar aur pine ke jungle, Ushu river ka view.</span></li>
+        <li><span><b>Mahodand Lake:</b> Kalam ki mashhoor jheel. Winter mein kinare barf ho sakti hai.</span></li>
+        <li><span><b>Saif-ul-Malook / Saifullah Jheel</b> (optional): yeh Naran wali Saif-ul-Malook se alag hai. Visit road aur weather par depend karega.</span></li>
+      </ul></div>
+    <div class="card"><div class="t">Dopahar</div><p>Hotel mein lunch aur check-out.</p></div>
+    <div class="card"><div class="t">Return route</div><p>Kalam → Mingora → Chakdara → M1 Motorway → Islamabad. Raaste mein tea break aur Malakand view.</p></div>
+  </div>
+  <div class="stay"><div class="card"><div class="t">Raat · Tour end</div><p>Islamabad mein drop (Hard Rock Lodges ya guest ki choice)</p></div><div class="card"><div class="t">Extra stay</div><p>Islamabad mein mazeed rukne ka alag arrangement, extra cost ke saath</p></div></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>Representative images · 05</span></div>
+</section>
+
+<!-- 6 YOUR STAY -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">Your stay</div></div>
+  <div class="eyebrow">2 raatein · Deluxe category</div>
+  <h2 class="display h2" style="font-size:50px">Garam kamra,<br>barfili khirki</h2>
+  <p class="lead" style="margin-bottom:6mm">Din bhar ki sair ke baad aaram dah deluxe rooms. Bari khirkiyon se barf se dhake pahar aur pine ke jungle. Dinner aur breakfast hotel mein hi.</p>
+  <div class="photo" style="height:70mm;margin-bottom:4mm"><img src="img/7.jpg" alt=""><span class="cap">Night 1 · Malam Jabba</span></div>
+  <div class="stay" style="margin:0 0 6mm"><div class="card"><div class="t">24 December · Malam Jabba</div><p>Frontier Tower ya Corporate Lodges</p></div><div class="card"><div class="t">Included</div><p>Dinner aur breakfast</p></div></div>
+  <div class="photo" style="height:70mm;margin-bottom:4mm"><img src="img/8.jpg" alt=""><span class="cap">Night 2 · Kalam</span></div>
+  <div class="stay" style="margin:0"><div class="card"><div class="t">25 December · Kalam</div><p>Kabir's Hotel ya Florid Hotel</p></div><div class="card"><div class="t">Room sharing</div><p>4 persons per room · couples ke liye alag room</p></div></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>Representative room images · 06</span></div>
+</section>
+
+<!-- 7 INCLUSIONS / PACKING -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill light">What's included</div></div>
+  <div class="eyebrow">Package details</div>
+  <h2 class="display h2" style="font-size:50px">Kya shamil hai,<br>kya nahi</h2>
+  <div class="ie">
+    <div class="card"><h3>Inclusions</h3><ul class="ticks">
+      <li>Coaster transport (Islamabad se Islamabad)</li>
+      <li>Prado jeeps (Ushu aur Mahodand ke liye)</li>
+      <li>2 raat hotel stay (24 aur 25 Dec), deluxe category</li>
+      <li>Breakfast aur dinner hotel mein</li>
+      <li>Tour guide</li></ul></div>
+    <div class="card"><h3>Exclusions</h3><ul class="cross">
+      <li>Lunch (guests ki apni choice)</li>
+      <li>Personal expenses, shopping, extra drinks</li>
+      <li>Ski lift ticket aur entry fees (agar lagti hain)</li>
+      <li>Islamabad mein extra stay</li>
+      <li>Natural events (road closure, landslide, snowfall, weather) ki wajah se extra cost, jo client ko dena hoga</li></ul></div>
+  </div>
+  <div class="photo" style="height:62mm;margin-bottom:6mm"><img src="img/6.jpg" alt=""><span class="cap">Bonfire night · Kalam</span></div><div class="eyebrow" style="margin-bottom:10px">Packing aur advice</div>
+  <div class="pack">
+    PACK
+  </div>
+  <div class="card" style="margin-top:10px;background:var(--ice);box-shadow:none"><p><b>Weather note:</b> Pahari raston par barfbari, road closure ya landslide ki surat mein itinerary mein tabdeeli ho sakti hai. Guests ki safety hamesha pehli tarjeeh hai.</p></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>07</span></div>
+</section>
+
+<!-- 8 PRICING / BOOKING -->
+<section class="page">
+  <div class="top"><div class="brand">explora<i>.pk</i></div><div class="pill">Book now</div></div>
+  <div class="eyebrow">Tour cost</div>
+  <h2 class="display h2" style="font-size:50px">Package price</h2>
+  <div class="prices">
+    <div class="price main"><div class="lbl">Per person</div><div class="amt">PKR 24,000</div><div class="per">4 persons room sharing</div></div>
+    <div class="price"><span class="tagx">Couples</span><div class="lbl">Per person</div><div class="amt">PKR 27,000</div><div class="per">Couple room</div></div>
+  </div>
+  <div class="kids">
+    <div class="card"><div class="k">FREE</div><p>Bachay 3 saal se kam</p></div>
+    <div class="card"><div class="k">50% OFF</div><p>Bachay 3 se 8 saal</p></div>
+    <div class="card"><div class="k">FULL</div><p>8 saal aur us se upar</p></div>
+  </div>
+  <div class="eyebrow" style="margin-bottom:8px">Booking · 50% advance payment</div>
+  <div class="bank">
+    <div class="row"><span>Bank</span><b>Allied Bank Limited</b></div>
+    <div class="row"><span>Account title</span><b>Explora.pk</b></div>
+    <div class="row"><span>Account number</span><b class="acc">0750 0011 0201 4003 0017</b></div>
+  </div>
+  <div class="steps" style="margin-bottom:0">
+    <div class="card"><div class="n">1</div><p>Total amount ka <b>50% advance</b> upar diye gaye account mein transfer karein.</p></div>
+    <div class="card"><div class="n">2</div><p>Payment ka <b>screenshot</b> naam aur guests ki tadaad ke saath <b>0304 8983740</b> par WhatsApp karein.</p></div>
+    <div class="card"><div class="n">3</div><p>Seat <b>confirm</b>. Baqi 50% departure se pehle.</p></div>
+  </div>
+  <div class="cta"><img src="img/0.jpg" alt=""><div class="ov"><div class="display">Seats limited hain</div><p>Swat ki barfili wadiyon mein apni jagah aaj hi book karein.</p><div style="display:flex;gap:10px;margin-top:12px"><span style="background:#fff;color:#0F2A3F;font:700 13px DM Sans;padding:8px 14px;border-radius:30px">WhatsApp / Call · 0304 8983740</span><span style="background:#2F7FB8;color:#fff;font:700 13px DM Sans;padding:8px 14px;border-radius:30px">Instagram · @explora.pk</span></div></div></div>
+  <div class="foot"><span><b>explora.pk</b> · WhatsApp / Call 0304 8983740 · Instagram @explora.pk</span><span>08</span></div>
+</section>
+
+<script>
+const ic={
+ snow:'<path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/>',
+ lift:'<path d="M2 5l20 4M12 7v5M7 12h10v6H7zM9 18v2M15 18v2"/>',
+ tree:'<path d="M12 2 6 10h3l-4 6h5v6h4v-6h5l-4-6h3z"/>',
+ fire:'<path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 3-4 5-4 8-1-1-2-2-2-4-2 2-3 5-3 8 0 4 3 7 7 7z"/>',
+ jeep:'<path d="M3 16V9l3-4h8l3 4h3v7M3 16h18M7 19a2 2 0 1 0 0-.1M17 19a2 2 0 1 0 0-.1"/>',
+ lake:'<path d="M2 18c2 1 4 1 6 0s4-1 6 0 4 1 6 0M2 14c2 1 4 1 6 0s4-1 6 0 4 1 6 0M7 10l3-5 3 4 2-2 3 3"/>',
+ hotel:'<path d="M3 21V7l9-4 9 4v14M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01"/>',
+ bus:'<path d="M4 17V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v11M4 11h16M4 17h16M7 20v-3M17 20v-3"/>',
+ jacket:'<path d="M8 3 4 6v15h5V9M16 3l4 3v15h-5V9M8 3l4 4 4-4M12 7v14"/>',
+ bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+ pill:'<path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7zM7 7l7 7"/>',
+ cash:'<path d="M3 6h18v12H3zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6M6 9v.01M18 15v.01"/>'};
+const svg=(k,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#2F7FB8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
+const HL=[['bus','Coaster transport: Islamabad se Islamabad'],['lift','Malam Jabba chairlift aur valley view'],['hotel','2 raatein deluxe hotels mein'],['tree','Kalam ke pine forests aur river views'],['jeep','Prado jeep safari: Ushu aur Mahodand'],['lake','Mahodand Lake ki barfili jheel'],['fire','Bonfire aur jamming session'],['snow','Breakfast aur dinner included']];
+document.body.innerHTML=document.body.innerHTML.replace('HIGHLIGHTS',HL.map(([k,t])=>`<div>${svg(k)}<span>${t}</span></div>`).join(''))
+ .replace('PACK',[['jacket','Garam kapray','Thermal, jacket, gloves, cap aur waterproof jootay'],['bolt','Power bank & torch','Pahari raston par network aur bijli kabhi kam hoti hai'],['pill','Medicines','Altitude aur motion sickness ke liye'],['cash','Cash','Choti dukanon aur jeep walon ke liye']].map(([k,t,d])=>`<div class="card">${svg(k,24)}<div class="t">${t}</div><p>${d}</p></div>`).join(''));
+// light snowfall on every page
+document.querySelectorAll('.page').forEach((p,pi)=>{let s=pi*7+3;const r=()=>{s=Math.sin(s)*10000;return s-Math.floor(s)};let o='';
+ for(let i=0;i<(pi===0?70:28);i++)o+=`<circle cx="${r()*794}" cy="${r()*1123}" r="${.8+r()*2.2}" fill="${pi===0?'#fff':'#BFD8EC'}" opacity="${.35+r()*.5}"/>`;
+ p.insertAdjacentHTML('beforeend',`<svg class="flakes" viewBox="0 0 794 1123" preserveAspectRatio="none">${o}</svg>`)});
+</script>
+</body></html>
