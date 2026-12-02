@@ -269,7 +269,7 @@ document.getElementById('mbtns').innerHTML=ic('marker',13)+ic('back',13)+`<span 
 document.getElementById('tlico').innerHTML=ic('snap',13)+ic('link',13)+ic('marker',13)+ic('wrench',13);
 document.querySelectorAll('.hd .lk').forEach(e=>e.insertAdjacentHTML('beforeend',ic('lock',12)));
 // clients as audio clips with waveforms
-const cl=['OUBG Mobile','Jameel Sweets','GIDS','Last Crumb'];
+const cl=['PUBG Mobile','Jameel Sweets','GIDS','Last Crumb'];
 const wave=()=>{let d='M0 8';for(let x=0;x<=200;x+=3)d+=` L${x} ${8-(Math.abs(Math.sin(x*.37)*Math.cos(x*.11))*7+1)} L${x+1.5} ${8+(Math.abs(Math.sin(x*.29))*6+1)}`;return `<svg class="wave" viewBox="0 0 200 16" preserveAspectRatio="none"><path d="${d}" stroke="#B8F0CC" stroke-width="1" fill="none"/></svg>`};
 document.getElementById('clients').innerHTML=cl.map((c,i)=>`<div class="clip au" style="left:${1+i*24.5}%;width:23.5%">${wave()}<b>${c}</b><span>CLIENT</span></div>`).join('');
 </script>
