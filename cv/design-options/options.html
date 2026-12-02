@@ -1,0 +1,227 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Inter+Tight:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#c9ccd2;display:flex;gap:36px;padding:36px;width:max-content}
+.page{width:794px;height:1123px;position:relative;overflow:hidden;flex:none}
+ul{list-style:none}
+
+/* ============ A · TIMELINE (NLE UI) ============ */
+.A{background:#141518;color:#E7E9EE;font-family:"Space Grotesk",sans-serif}
+.A .mono{font-family:"JetBrains Mono",monospace}
+.A .bar{height:34px;background:#1C1E22;border-bottom:1px solid #2A2D33;display:flex;align-items:center;gap:8px;padding:0 18px;font:500 11px "JetBrains Mono";color:#7C828D}
+.A .bar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.A .bar span.r{margin-left:auto;color:#FF7A1A}
+.A .hero{display:grid;grid-template-columns:1fr 250px;gap:0;border-bottom:1px solid #2A2D33}
+.A .viewer{padding:30px 34px;position:relative}
+.A .viewer::after{content:"";position:absolute;inset:14px;border:1px solid #2A2D33;border-radius:6px;pointer-events:none}
+.A .viewer .tc{font:600 12px "JetBrains Mono";color:#FF7A1A;letter-spacing:.08em}
+.A h1{font:700 58px/1 "Space Grotesk";letter-spacing:-.03em;margin:10px 0 8px}
+.A .role{font:500 15px "Space Grotesk";color:#AEB3BD}
+.A .role b{color:#fff;font-weight:700}
+.A .chips{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+.A .chip{font:600 10.5px "JetBrains Mono";padding:5px 9px;border-radius:4px;background:#22252B;color:#C9CED8;border:1px solid #30343B}
+.A .chip.ai{background:linear-gradient(90deg,#FF7A1A,#FF3D7F);color:#fff;border:0}
+.A .meta{background:#1A1C20;border-left:1px solid #2A2D33;padding:28px 22px;display:flex;flex-direction:column;gap:14px}
+.A .meta small{display:block;font:600 9.5px "JetBrains Mono";color:#FF7A1A;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+.A .meta div{font:400 12.5px/1.4 "Space Grotesk";color:#D5D9E0}
+.A .body{display:grid;grid-template-columns:1fr 250px}
+.A .main{padding:24px 34px}
+.A .side{background:#1A1C20;border-left:1px solid #2A2D33;padding:24px 22px;height:100%}
+.A h2{font:600 11px "JetBrains Mono";letter-spacing:.2em;color:#7C828D;text-transform:uppercase;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.A h2 b{color:#FF7A1A}
+.A h2::after{content:"";flex:1;height:1px;background:#2A2D33}
+.A p.sum{font:400 13px/1.6 "Space Grotesk";color:#C9CED8;margin-bottom:22px}
+.A .track{position:relative;margin-bottom:22px}
+.A .ruler{display:flex;justify-content:space-between;font:500 9.5px "JetBrains Mono";color:#5F6570;border-bottom:1px solid #2A2D33;padding-bottom:4px;margin-bottom:8px}
+.A .clip{border-radius:6px;padding:10px 12px;margin-bottom:8px;position:relative}
+.A .clip .h{display:flex;justify-content:space-between;align-items:baseline}
+.A .clip b{font:700 14px "Space Grotesk";color:#fff}
+.A .clip .d{font:600 10px "JetBrains Mono";color:rgba(255,255,255,.8)}
+.A .clip .co{font:600 10.5px "JetBrains Mono";letter-spacing:.06em;color:rgba(255,255,255,.85);margin:2px 0 6px}
+.A .clip li{font:400 11.8px/1.5 "Space Grotesk";color:rgba(255,255,255,.88);padding-left:12px;position:relative}
+.A .clip li::before{content:"›";position:absolute;left:0;color:rgba(255,255,255,.7)}
+.A .v3{background:linear-gradient(90deg,#FF7A1A,#E8501A)}
+.A .v2{background:#2B5C8A}
+.A .v1{background:#3B3F47}
+.A .lane{display:grid;grid-template-columns:26px 1fr;gap:8px;align-items:start}
+.A .lane .tag{font:700 10px "JetBrains Mono";color:#7C828D;padding-top:12px}
+.A .meter{margin-bottom:12px}
+.A .meter .l{display:flex;justify-content:space-between;font:500 12px "Space Grotesk";margin-bottom:5px}
+.A .meter .l span{font:600 11px "JetBrains Mono";color:#FF7A1A}
+.A .meter .b{height:8px;border-radius:2px;background:repeating-linear-gradient(90deg,#2A2D33 0 6px,transparent 6px 8px)}
+.A .meter .b i{display:block;height:100%;background:repeating-linear-gradient(90deg,#3DDC84 0 6px,transparent 6px 8px);-webkit-mask:linear-gradient(90deg,#000 70%,#000);}
+.A .meter .b i.hot{background:repeating-linear-gradient(90deg,#3DDC84 0 6px,transparent 6px 8px),linear-gradient(90deg,transparent 75%,#FFC53D 75%,#FF5A3D)}
+.A .tools{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.A .edu b{display:block;font:700 13px "Space Grotesk"}
+.A .edu span{font:400 11.5px/1.5 "Space Grotesk";color:#AEB3BD}
+.A .foot{position:absolute;left:0;right:0;bottom:0;height:30px;background:#1C1E22;border-top:1px solid #2A2D33;display:flex;align-items:center;padding:0 18px;font:500 10.5px "JetBrains Mono";color:#7C828D}
+.A .foot span{margin-left:auto;color:#FF7A1A}
+
+/* ============ B · CLEAN PRO (light) ============ */
+.B{background:#FBFBFA;color:#16181D;font-family:"Inter Tight",sans-serif;padding:52px 56px}
+.B .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #16181D;padding-bottom:18px}
+.B h1{font:800 50px/1 "Inter Tight";letter-spacing:-.035em}
+.B .role{font:500 15px "Inter Tight";color:#4A4F59;margin-top:8px}
+.B .role em{font-style:normal;color:#5B3DF5;font-weight:700}
+.B .contact{text-align:right;font:400 12px/1.7 "Inter Tight";color:#4A4F59}
+.B .grid{display:grid;grid-template-columns:1fr 215px;gap:34px;margin-top:26px}
+.B h2{font:700 11px "Inter Tight";letter-spacing:.18em;text-transform:uppercase;color:#5B3DF5;margin-bottom:12px}
+.B p.sum{font:400 13.2px/1.65 "Inter Tight";color:#2E323A;margin-bottom:24px}
+.B .job{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:14px 0;border-top:1px solid #E3E4E8}
+.B .job .when{font:600 11px/1.4 "Inter Tight";color:#7A7F89}
+.B .job .when b{display:block;color:#16181D;font-size:12px}
+.B .job h3{font:700 15px "Inter Tight"}
+.B .job .co{font:600 11.5px "Inter Tight";color:#5B3DF5;margin:1px 0 6px}
+.B .job li{font:400 12.3px/1.55 "Inter Tight";color:#3A3F48;padding-left:12px;position:relative}
+.B .job li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;background:#16181D}
+.B .aibox{background:#16181D;color:#fff;border-radius:10px;padding:16px 16px 14px;margin-bottom:22px}
+.B .aibox h2{color:#B9A8FF;margin-bottom:8px}
+.B .aibox p{font:400 11.8px/1.5 "Inter Tight";color:#D7D9DE;margin-bottom:10px}
+.B .tg{display:flex;flex-wrap:wrap;gap:5px}
+.B .tg span{font:600 10.5px "Inter Tight";padding:4px 8px;border-radius:20px;border:1px solid #D5D7DD;color:#2E323A}
+.B .aibox .tg span{border-color:#3A3D46;color:#fff}
+.B .sk{margin-bottom:10px}
+.B .sk .l{display:flex;justify-content:space-between;font:600 12px "Inter Tight";margin-bottom:4px}
+.B .sk .b{height:4px;background:#E3E4E8;border-radius:4px}
+.B .sk .b i{display:block;height:100%;background:#16181D;border-radius:4px}
+.B .side>div{margin-bottom:22px}
+.B .frames{position:absolute;right:56px;top:52px;display:flex;gap:4px}
+.B .frames i{width:10px;height:7px;border:1.5px solid #16181D;border-radius:1px}
+
+/* ============ C · CINEMATIC CREDITS ============ */
+.C{background:#08080B;color:#EDEBF2;font-family:Manrope,sans-serif}
+.C .glow{position:absolute;inset:0;background:radial-gradient(60% 40% at 80% 0%,rgba(124,77,255,.45),transparent 70%),radial-gradient(50% 35% at 0% 30%,rgba(0,212,255,.22),transparent 70%),radial-gradient(70% 30% at 50% 100%,rgba(255,106,0,.18),transparent 70%)}
+.C .grain{position:absolute;inset:0;opacity:.07;background-image:repeating-radial-gradient(circle at 17% 32%,#fff 0 1px,transparent 1px 3px)}
+.C .in{position:relative;padding:50px 54px}
+.C .lb{position:absolute;left:0;right:0;height:26px;background:#000}
+.C .eyebrow{font:700 11px Manrope;letter-spacing:.42em;text-transform:uppercase;color:#9C8CFF}
+.C h1{font:800 76px/.92 Syne;letter-spacing:-.02em;margin:14px 0 6px;background:linear-gradient(90deg,#fff 40%,#B9A8FF);-webkit-background-clip:text;color:transparent}
+.C .role{font:italic 400 26px "Instrument Serif";color:#C9C4D6}
+.C .contact{display:flex;gap:22px;margin:18px 0 28px;font:500 12px Manrope;color:#A7A2B4}
+.C .contact b{color:#fff;font-weight:700}
+.C .credits{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.C h2{font:700 10.5px Manrope;letter-spacing:.32em;text-transform:uppercase;color:#7D7891;margin-bottom:12px;text-align:left}
+.C .sum{font:400 13.5px/1.65 Manrope;color:#D6D2E0;grid-column:1/-1;border-left:2px solid #7C4DFF;padding-left:16px}
+.C .scene{margin-bottom:16px}
+.C .scene .n{font:700 10px Manrope;letter-spacing:.2em;color:#FF7A1A}
+.C .scene h3{font:700 19px Syne;margin:2px 0}
+.C .scene .co{font:italic 400 15px "Instrument Serif";color:#B9A8FF}
+.C .scene p{font:400 12px/1.55 Manrope;color:#BDB8C9;margin-top:4px}
+.C .ai{background:linear-gradient(135deg,rgba(124,77,255,.22),rgba(0,212,255,.10));border:1px solid rgba(185,168,255,.35);border-radius:14px;padding:16px 18px;margin-bottom:16px}
+.C .ai b{font:800 15px Syne}
+.C .ai p{font:400 12px/1.5 Manrope;color:#D6D2E0;margin-top:4px}
+.C .tags{display:flex;flex-wrap:wrap;gap:6px}
+.C .tags span{font:600 10.5px Manrope;padding:5px 10px;border-radius:30px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.C .tags span.h{background:#7C4DFF;border-color:#7C4DFF;color:#fff}
+.C .stat{display:flex;gap:10px;margin:16px 0}
+.C .stat div{flex:1;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px}
+.C .stat b{display:block;font:800 26px Syne}
+.C .stat small{font:600 9.5px Manrope;letter-spacing:.14em;text-transform:uppercase;color:#9C97AA}
+.C .end{position:absolute;left:54px;right:54px;bottom:42px;display:flex;justify-content:space-between;font:600 10px Manrope;letter-spacing:.3em;color:#6E6981;text-transform:uppercase}
+</style></head><body>
+
+<!-- ================= A ================= -->
+<section class="page A">
+  <div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i>&nbsp; FAHAD_QADEER_CV.prproj <span class="r">● REC 00:04:00:00</span></div>
+  <div class="hero">
+    <div class="viewer">
+      <div class="tc">▶ PROGRAM · 00:00:00:00</div>
+      <h1>Fahad Qadeer</h1>
+      <div class="role"><b>AI Video Creator</b> · Cinematic Editor · Motion Designer</div>
+      <div class="chips"><span class="chip ai">HIGGSFIELD EXPERT</span><span class="chip">AI FILMMAKING</span><span class="chip">MOTION DESIGN</span><span class="chip">DRONE</span></div>
+    </div>
+    <div class="meta">
+      <div><small>Location</small>G9/2, Islamabad, PK</div>
+      <div><small>Email</small>howdothis50@gmail.com</div>
+      <div><small>Phone</small>0304 8983740</div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="main">
+      <h2><b>01</b> Synopsis</h2>
+      <p class="sum">Video editor and motion designer with 4+ years cutting story-driven content for PR, travel, real estate and e-commerce brands. Specialist in AI filmmaking with Higgsfield: generating, directing and editing AI video, images and voice into finished campaigns. Comfortable across the full pipeline, from shoot and drone footage to colour, motion graphics and delivery.</p>
+      <h2><b>02</b> Experience · Timeline</h2>
+      <div class="track">
+        <div class="ruler"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+        <div class="lane"><span class="tag">V3</span><div class="clip v3"><div class="h"><b>Video Editor &amp; AI Content Creator</b><span class="d">6 MONTHS</span></div><div class="co">ESKILLVISOR · JUN 2026 — PRESENT</div><ul><li>Motion design and promo videos for e-commerce training and investment campaigns</li><li>AI video, image and voice production with Higgsfield</li><li>Reels, Shorts and event promos for social media</li></ul></div></div>
+        <div class="lane"><span class="tag">V2</span><div class="clip v2"><div class="h"><b>Video Editor</b><span class="d">1.5 YEARS</span></div><div class="co">CONSTANTINE PR · JAN 2025 — JUN 2026</div><ul><li>Edited PR-driven video content and campaign deliverables</li></ul></div></div>
+        <div class="lane"><span class="tag">V1</span><div class="clip v1"><div class="h"><b>Video Editor</b><span class="d">2 YEARS</span></div><div class="co">CADARCH &amp; TREO TRAVELS · 2021 — 2023</div><ul><li>Travel and real estate videos shaping brand storytelling for clients</li></ul></div></div>
+      </div>
+      <h2><b>03</b> Education</h2>
+      <div class="edu"><b>BS, Media Production</b><span>International Islamic University (IIUI), Islamabad · 2019 — 2023</span></div>
+    </div>
+    <div class="side">
+      <h2><b>04</b> Levels</h2>
+      <div class="meter"><div class="l">Videography<span>95%</span></div><div class="b"><i class="hot" style="width:95%"></i></div></div>
+      <div class="meter"><div class="l">Video Editing<span>92%</span></div><div class="b"><i class="hot" style="width:92%"></i></div></div>
+      <div class="meter"><div class="l">Motion Design<span>85%</span></div><div class="b"><i style="width:85%"></i></div></div>
+      <h2 style="margin-top:20px"><b>05</b> AI Toolkit</h2>
+      <div class="tools"><span class="chip ai">Higgsfield</span><span class="chip">AI video models</span><span class="chip">Text / image to video</span><span class="chip">AI voiceover</span><span class="chip">Prompt direction</span></div>
+      <h2><b>06</b> Toolkit</h2>
+      <div class="tools"><span class="chip">Premiere Pro</span><span class="chip">After Effects</span><span class="chip">DaVinci Resolve</span><span class="chip">Colour grading</span><span class="chip">Aerial / Drone</span></div>
+      <h2><b>08</b> Clients</h2><div class="tools"><span class="chip">OUBG Mobile</span><span class="chip">Jameel Sweets</span><span class="chip">GIDS</span><span class="chip">Last Crumb</span></div><h2><b>07</b> Extra</h2>
+      <p style="font:400 12px/1.5 'Space Grotesk';color:#C9CED8"><b style="color:#fff">Owns a drone rig.</b> In-house aerial photography and videography.</p>
+    </div>
+  </div>
+  <div class="foot">SEQ 01 · 1080p · 25fps<span>00:04:00:00 / 00:04:00:00</span></div>
+</section>
+
+<!-- ================= B ================= -->
+<section class="page B">
+  <div class="top">
+    <div><h1>Fahad Qadeer</h1><div class="role">Video Editor · Motion Designer · <em>AI Filmmaker (Higgsfield)</em></div></div>
+    <div class="contact">G9/2, Islamabad, Pakistan<br>howdothis50@gmail.com<br>0304 8983740</div>
+  </div>
+  <div class="grid">
+    <div>
+      <h2>Profile</h2>
+      <p class="sum">Video editor and motion designer with 4+ years cutting story-driven content for PR, travel, real estate and e-commerce brands. Specialist in AI filmmaking with Higgsfield: generating, directing and editing AI video, images and voice into finished campaigns. Comfortable across the full pipeline, from shoot and drone footage to colour, motion graphics and delivery.</p>
+      <h2>Experience</h2>
+      <div class="job"><div class="when"><b>Jun 2026 – Present</b>6 months</div><div><h3>Video Editor &amp; AI Content Creator</h3><div class="co">ESkillVisor</div><ul><li>Motion design and promo videos for e-commerce training and investment campaigns</li><li>AI video, image and voice production with Higgsfield</li><li>Reels, Shorts and event promos for social media</li></ul></div></div>
+      <div class="job"><div class="when"><b>Jan 2025 – Jun 2026</b>1.5 years</div><div><h3>Video Editor</h3><div class="co">Constantine PR</div><ul><li>Edited PR-driven video content and campaign deliverables</li></ul></div></div>
+      <div class="job"><div class="when"><b>2021 – 2023</b>2 years</div><div><h3>Video Editor</h3><div class="co">CADARCH &amp; Treo Travels</div><ul><li>Travel and real estate videos shaping brand storytelling for clients</li></ul></div></div>
+      <h2 style="margin-top:18px">Education</h2>
+      <div class="job" style="border-top:1px solid #E3E4E8"><div class="when"><b>2019 – 2023</b></div><div><h3>BS, Media Production</h3><div class="co" style="color:#4A4F59">International Islamic University (IIUI), Islamabad</div></div></div>
+    </div>
+    <div class="side">
+      <div class="aibox"><h2>AI Filmmaking</h2><p>Higgsfield expert: AI video generation, AI images and voice, directed with prompt craft and finished in the edit.</p><div class="tg"><span>Higgsfield</span><span>AI video models</span><span>Image to video</span><span>AI voiceover</span><span>Prompting</span></div></div>
+      <div><h2>Skills</h2>
+        <div class="sk"><div class="l">Videography<span>95%</span></div><div class="b"><i style="width:95%"></i></div></div>
+        <div class="sk"><div class="l">Video Editing<span>92%</span></div><div class="b"><i style="width:92%"></i></div></div>
+        <div class="sk"><div class="l">Motion Design<span>85%</span></div><div class="b"><i style="width:85%"></i></div></div></div>
+      <div><h2>Toolkit</h2><div class="tg"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Colour grading</span><span>Aerial / Drone</span></div></div>
+      <div><h2>Clients</h2><div class="tg"><span>OUBG Mobile</span><span>Jameel Sweets</span><span>GIDS</span><span>Last Crumb</span></div></div><div><h2>Extra</h2><p style="font:400 12px/1.5 'Inter Tight';color:#3A3F48"><b>Owns a drone rig.</b> In-house aerial photography and videography.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C ================= -->
+<section class="page C">
+  <div class="glow"></div><div class="grain"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>
+  <div class="in">
+    <div class="eyebrow" style="margin-top:14px">A Fahad Qadeer Production</div>
+    <h1>Fahad<br>Qadeer</h1>
+    <div class="role">AI filmmaker, cinematic editor &amp; motion designer</div>
+    <div class="contact"><span><b>Islamabad</b> G9/2</span><span>howdothis50@gmail.com</span><span><b>0304 8983740</b></span></div>
+    <div class="credits">
+      <p class="sum">Video editor and motion designer with 4+ years cutting story-driven content for PR, travel, real estate and e-commerce brands. Specialist in AI filmmaking with Higgsfield: generating, directing and editing AI video, images and voice into finished campaigns.</p>
+      <div>
+        <h2>Featuring · Experience</h2>
+        <div class="scene"><div class="n">SCENE 03 · JUN 2026 — PRESENT · 6 MONTHS</div><h3>Video Editor &amp; AI Content Creator</h3><div class="co">ESkillVisor</div><p>Motion design and promo videos for e-commerce campaigns. AI video, image and voice with Higgsfield. Reels, Shorts and event promos.</p></div>
+        <div class="scene"><div class="n">SCENE 02 · JAN 2025 — JUN 2026 · 1.5 YEARS</div><h3>Video Editor</h3><div class="co">Constantine PR</div><p>PR-driven video content and campaign deliverables.</p></div>
+        <div class="scene"><div class="n">SCENE 01 · 2021 — 2023</div><h3>Video Editor</h3><div class="co">CADARCH &amp; Treo Travels</div><p>Travel and real estate brand storytelling.</p></div>
+      </div>
+      <div>
+        <div class="ai"><b>Higgsfield Expert</b><p>AI video generation, AI images and voiceover, prompt direction for the latest video models, finished in the edit.</p></div>
+        <div class="stat"><div><b>4+</b><small>Years editing</small></div><div><b>95%</b><small>Videography</small></div><div><b>92%</b><small>Editing</small></div></div>
+        <h2>Toolkit</h2>
+        <div class="tags" style="margin-bottom:14px"><span class="h">Higgsfield</span><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Colour grading</span><span>Drone</span><span>Motion design 85%</span></div>
+        <h2>Starring clients</h2><div class="tags" style="margin-bottom:14px"><span>OUBG Mobile</span><span>Jameel Sweets</span><span>GIDS</span><span>Last Crumb</span></div><h2>Education</h2>
+        <p style="font:700 13px Manrope">BS, Media Production</p><p style="font:400 12px/1.5 Manrope;color:#BDB8C9">IIUI Islamabad · 2019 — 2023</p>
+      </div>
+    </div>
+  </div>
+  <div class="end"><span>Fahad_Qadeer_CV</span><span>The End · Roll credits</span></div>
+</section>
+</body></html>
